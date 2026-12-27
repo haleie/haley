@@ -1,11 +1,132 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hant">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>haley-portfolio</title>
+  <title>Haley — Portfolio 2026</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
 </head>
 <body>
-  <main><h1>haley-portfolio</h1></main>
+  <section class="entrance" id="entrance" hidden aria-label="Portfolio 2026 封面">
+    <div class="entrance-ink" aria-hidden="true"><span>CONTENT</span><img src="assets/star.webp" alt=""></div>
+    <canvas id="eraser" aria-hidden="true"></canvas>
+    <img class="cover-dvd" src="assets/tv-logo.webp" alt="" aria-hidden="true">
+    <button class="entrance-key" type="button" aria-label="進入作品集"><img src="assets/star.webp" alt=""></button>
+  </section>
+
+  <div id="site">
+    <header class="masthead" id="top">
+      <button class="wordmark" type="button" data-cover aria-label="返回封面"><img src="assets/star.webp" alt="" width="22" height="22"> Haley</button>
+      <nav aria-label="網站導覽"><a href="#works">CONTENT</a><a href="#about">ABOUT ME</a><a href="#contact">CONTACT ↗</a></nav>
+    </header>
+
+    <main>
+      <section class="landing" id="works" data-view aria-label="老電視與作品目錄">
+        <header class="arcade-head"><img src="assets/star.webp" width="32" height="32" alt=""><button type="button" class="layout-switch" aria-pressed="false" aria-label="調整首頁版面" title="調整首頁版面">⚙</button></header>
+        <div class="games">
+          <div class="game game-tv" id="game-tv" tabindex="-1">
+            <div class="game-editor" hidden><button type="button" class="game-move" aria-label="移動電視，方向鍵切換位置">✥</button><button type="button" class="game-resize" aria-label="調整電視大小，方向鍵縮放">⤡</button></div>
+            <div class="tv-case">
+              <div class="tv-screen" aria-label="聖誕音樂播放器">
+                <span class="tv-glass" aria-hidden="true"></span>
+                <div class="tv-player">
+                  <h2>CHRISTMAS</h2>
+                  <div class="tv-disc" aria-hidden="true"><img src="assets/star.webp" alt=""></div>
+                  <div class="tv-transport"><button type="button" class="tv-replay" aria-label="從頭播放">↺</button><button type="button" class="tv-play" aria-label="播放聖誕音樂" aria-pressed="false">▶</button><button type="button" class="tv-loop" aria-label="循環播放" aria-pressed="true">↻</button></div>
+                  <div class="tv-time"><span class="tv-elapsed">0:00</span><input class="tv-seek" type="range" min="0" max="1" step=".01" value="0" aria-label="播放進度"><span class="tv-duration">0:00</span></div>
+                  <p class="tv-error" role="status" hidden>音樂暫時無法播放</p>
+                </div>
+              </div>
+              <div class="tv-panel"><button type="button" class="tv-power" aria-label="電視電源" aria-pressed="true"></button><span aria-hidden="true">01</span><i aria-hidden="true"></i></div>
+            </div>
+            <audio class="tv-audio" src="assets/christmas.mp3" preload="metadata" loop></audio>
+          </div>
+          <section class="game game-catalog" id="game-catalog" aria-labelledby="index-title">
+            <div class="game-editor" hidden><button type="button" class="game-move" aria-label="移動目錄，方向鍵切換位置">✥</button><button type="button" class="game-resize" aria-label="調整目錄大小，方向鍵縮放">⤡</button></div>
+            <h1 id="index-title">CONTENT</h1>
+            <nav class="catalog-grid" aria-label="作品分類">
+              <a href="#sccd"><img src="assets/sccd.webp" alt=""><span>(a) SCCD DEGREESHOW 2026</span></a>
+              <a href="#on-bed"><img src="assets/on-bed.webp" alt=""><span>(b) ON BED</span></a>
+              <a href="#want-it"><img src="assets/want-it.webp" alt=""><span>(c) I KNOW YOU WANT IT!</span></a>
+              <a href="#experience"><img src="assets/experience.webp" alt=""><span>(d) EXPERIENCE &amp; VISUAL DESIGN</span></a>
+            </nav>
+          </section>
+        </div>
+        <nav class="chapter-band" aria-label="快速前往作品"><a href="#sccd">(a) SCCD DEGREESHOW 2026</a><a href="#on-bed">(b) ON BED</a><a href="#want-it">(c) I KNOW YOU WANT IT!</a><a href="#experience">(d) EXPERIENCE &amp; VISUAL DESIGN</a></nav>
+      </section>
+
+      <article class="project project-sccd" id="sccd" data-view>
+        <header class="project-head"><span>(a)</span><h2>SCCD DEGREESHOW<br>2026</h2><p>PUBLICITY DIRECTOR</p></header>
+        <div class="project-interaction feature-switch">
+          <div class="segment" aria-label="選擇節目"><button type="button" data-feature="reels" aria-pressed="true">誰在賺畢展費</button><button type="button" data-feature="faces" aria-pressed="false">面_面俱到</button></div>
+          <div class="project-grid" data-feature-panel="reels">
+            <figure class="project-image"><img src="assets/sccd.webp" alt="《誰在賺畢展費》視覺" loading="lazy"></figure>
+            <div class="project-copy"><h3>誰在賺畢展費</h3><p>《誰在賺畢展費》是一檔以「打工學生」為主題的突襲拍攝節目，透過紀錄學生一日打工日常，呈現設計系學生在創作理想與現實壓力之間的真實生活，讓觀眾看見學生努力完成畢業展的過程。</p><a href="https://www.instagram.com/reels/DUaZLKogUDo/" target="_blank" rel="noopener noreferrer">IG REELS ↗</a></div>
+          </div>
+          <div class="project-grid" data-feature-panel="faces" hidden>
+            <figure class="project-image faces"><img src="assets/faces.webp" alt="《面_面俱到》兩集訪談主視覺" loading="lazy"></figure>
+            <div class="project-copy"><h3>面_面俱到</h3><p>《面_面》俱到是一檔以「多重面貌」為核心的線上訪談節目，探討人們在完美表象與真實自我之間的切換。</p><a href="https://www.youtube.com/watch?v=8MZ7B1NxjEs&amp;t=3s" target="_blank" rel="noopener noreferrer">YT VIDEO ↗</a></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project project-bed" id="on-bed" data-view>
+        <header class="project-head"><span>(b)</span><h2>ON BED<br>2025</h2><p>PROJECT FOUNDER &amp; CREATIVE DIRECTOR</p></header>
+        <div class="project-grid bed-grid">
+          <div class="compare" aria-label="床上擂台海報與現場對照">
+            <img src="assets/ring.webp" alt="床上擂台現場" loading="lazy">
+            <img class="compare-overlay" src="assets/on-bed.webp" alt="床上擂台 ON BED 海報" loading="lazy">
+            <input type="range" min="0" max="100" value="50" aria-label="切換海報與現場視覺">
+            <span class="compare-divider" aria-hidden="true"><b>↔</b></span>
+          </div>
+          <div class="project-copy"><h3>床上擂台 ON BED</h3><p>期末趕作品的死線是設計系的集體壓力源。所有學生最渴望的地方就是「床」，但為了趕作業，大家只能被迫待在工作室。我想既然回不去，乾脆把床搬進系館中庭。</p><a href="https://www.instagram.com/reels/DIfnF7uTt5s/" target="_blank" rel="noopener noreferrer">IG REELS ↗</a></div>
+        </div>
+      </article>
+
+      <article class="project project-want" id="want-it" data-view>
+        <header class="project-head"><span>(c)</span><h2>I KNOW YOU<br>WANT IT!</h2><p>2024</p></header>
+        <div class="project-grid media-pair">
+          <figure class="project-image"><img src="assets/want-it.webp" alt="設計體驗營泡泡糖海報" loading="lazy"></figure>
+          <figure class="project-image"><img src="assets/bubble.webp" alt="設計體驗營的泡泡糖、貼紙和周邊" loading="lazy"></figure>
+          <div class="project-copy"><h3>我知道你想要對吧!</h3><p>此次主視覺以「泡泡糖」作為核心意象，象徵國高中生在青春期階段那股難以掩飾的渴望與衝動，一種情感的鼓脹與膨脹，即將在這個夏天爆發!</p><a href="https://www.instagram.com/reels/C7YrH4JyVYu/" target="_blank" rel="noopener noreferrer">IG REELS ↗</a></div>
+          <div class="game-match" id="game-match">
+            <div class="match-top"><output id="match-score" aria-label="配對進度" aria-live="polite">0 / 4</output><button class="match-reset" type="button" aria-label="重新洗牌">↻</button></div>
+            <div class="match-board" aria-label="作品翻牌"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project project-experience" id="experience" data-view>
+        <header class="project-head"><span>(d)</span><h2>EXPERIENCE &amp;<br>VISUAL DESIGN</h2></header>
+        <div class="poster-layout">
+          <figure class="tear-poster" aria-label="粉絲見面會海報與六張可撕票根">
+            <img class="poster-top" src="assets/fan-meet.png" alt="5F STUDIO 粉絲見面會海報" loading="lazy">
+            <div class="tear-row" aria-label="可撕票根"></div>
+          </figure>
+          <div class="poster-actions"><h3>↑5F?! STUDIO</h3><button class="tear-reset" type="button" aria-label="恢復海報票根" title="恢復票根">↻</button></div>
+        </div>
+        <div class="studio-grid">
+          <figure class="project-image"><img src="assets/youth.webp" alt="週三青年日的圖卡與現場" loading="lazy"><figcaption>週三青年日</figcaption></figure>
+          <figure class="project-image"><img src="assets/studio.webp" alt="5F STUDIO 的社群角色視覺" loading="lazy"><figcaption><a href="https://www.instagram.com/5f.studioo/" target="_blank" rel="noopener noreferrer">↑5F?! STUDIO ↗</a></figcaption></figure>
+          <figure class="project-image"><img src="assets/experience.webp" alt="哈吉咩咩的直播互動畫面" loading="lazy"><figcaption>哈吉咩咩｜直播互動</figcaption></figure>
+          <figure class="project-image"><img src="assets/visual.webp" alt="海報、3D 創作和標準字" loading="lazy"><figcaption>VISUAL DESIGN PORTFOLIO</figcaption></figure>
+        </div>
+      </article>
+
+      <section class="about" id="about" data-view aria-labelledby="about-title">
+        <div class="about-visual"><img src="assets/portrait.webp" alt="Haley 的作品集肖像" width="560" height="500" loading="lazy"></div>
+        <div class="about-copy">
+          <p class="eyebrow">ABOUT ME</p><h2 id="about-title">你好，我是言語 ☺</h2>
+          <p>dkfeopfikoeikfoewkiroewkroewkro kodskfolskdfsekdfeskfoewfjtigraeotikroae</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="contact" data-view>
+      <div><p class="eyebrow">(for)</p><h2>CONTACT</h2><a href="mailto:haleiebb@gmail.com">haleiebb@gmail.com ↗</a><small>© all right reserved by yenyu-chen</small></div>
+      <img src="assets/thanks.webp" alt="Thanks for watching" width="380" height="210" loading="lazy">
+    </footer>
+  </div>
 </body>
 </html>
