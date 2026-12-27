@@ -1,0 +1,22 @@
+# Local environment and credentials
+.env*
+.dev.vars*
+.npmrc
+.wrangler/
+secrets/
+credentials.json
+credentials.*.json
+passwords.*
+api-key.*
+api-keys.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.ppk
+
+# Dependencies and local files
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
